@@ -1,0 +1,2 @@
+# Customer_Segmentation_KMeans_Project
+Customer_Segmentation_KMeans_Project html code
